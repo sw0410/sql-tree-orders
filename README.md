@@ -24,11 +24,14 @@ PRAGMA foreign_keys = ON;
 | 파일 | 내용 |
 |---|---|
 | `schema.sql` | 표 5개 |
+| `erd.png` | 표 관계 그림(ERD) |
 | `data.sql` | 표마다 샘플 데이터 10줄 이상 |
 | `queries.sql` | 쿼리 15개 |
 | `results/` | 실행 결과 스크린샷 |
 
 ## 표 구조
+
+![ERD: 표 5개와 1:N 관계 4개](erd.png)
 
 | 표 | 한 줄 = | 다른 표를 가리키는 칸(FK) |
 |---|---|---|
