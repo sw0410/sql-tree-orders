@@ -84,6 +84,7 @@ CREATE INDEX 주문_고객사별
 ON 주문(고객사id);
 
 -- 인덱스를 쓰는지 확인: SCAN 주문 → SEARCH 주문 USING INDEX
+-- EXPLAIN QUERY PLAN은 SQLite 전용 문법
 EXPLAIN QUERY PLAN
 SELECT * FROM 주문
 WHERE 고객사id = 1;

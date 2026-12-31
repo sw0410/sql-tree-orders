@@ -18,7 +18,7 @@ CREATE TABLE 농장 (
 -- 한 줄 = 나무 종류 하나
 CREATE TABLE 나무 (
   id       INTEGER PRIMARY KEY,
-  이름     TEXT NOT NULL,
+  이름     TEXT NOT NULL UNIQUE,  -- 같은 나무가 두 줄이면 어느 줄이 맞는지 알 수 없다
   현재가격 INTEGER NOT NULL
 );
 
